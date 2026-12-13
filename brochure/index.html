@@ -56,7 +56,10 @@ a{color:inherit;text-decoration:none}
 .hero p{max-width:560px;margin:18px auto 0;font-size:18px}
 
 /* Compare */
-.compare{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 28px 44px}
+.compare{display:grid;grid-template-columns:1fr;margin:0 28px 44px}
+.cmp.us{padding:26px 28px}
+.cmp.us h3{font-size:21px;font-weight:800;color:#fff;margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,.18)}
+.cmp.us ul{font-size:17px;gap:11px}
 .cmp{border-radius:var(--r);padding:22px 20px}
 .cmp h3{font-size:15px;font-weight:700;margin-bottom:12px}
 .cmp ul{list-style:none;display:grid;gap:9px;font-size:15.5px;line-height:1.45}
@@ -65,7 +68,6 @@ a{color:inherit;text-decoration:none}
 .cmp.lab{background:#fff;border:1px solid var(--line);color:var(--muted)}
 .cmp.lab h3{color:var(--muted)}
 .cmp.us{background:var(--green-dk);color:#fff;box-shadow:0 14px 30px -14px rgba(29,96,60,.6)}
-.cmp.us h3{color:#A9E3AC}
 
 /* Section titles */
 .sec{padding:0 28px 46px}
@@ -131,7 +133,10 @@ a{color:inherit;text-decoration:none}
   .top img{width:180px}
   .hero{padding:26px 22px 32px}
   .hero p{font-size:16.5px}
-  .compare{grid-template-columns:1fr;margin:0 20px 38px}
+  .compare{margin:0 20px 38px}
+  .cmp.us{padding:22px 20px}
+  .cmp.us h3{font-size:19px}
+  .cmp.us ul{font-size:16px}
   .sec{padding:0 20px 40px}
   .benefits{grid-template-columns:1fr}
   .ben{display:grid;grid-template-columns:46px 1fr;column-gap:16px;padding:18px}
@@ -165,16 +170,8 @@ a{color:inherit;text-decoration:none}
   </section>
 
   <section class="compare" aria-label="השוואה">
-    <div class="cmp lab">
-      <h3>ישירות מול המעבדה</h3>
-      <ul>
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A9B4AC" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>מחירון מלא ותשלום מראש</li>
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A9B4AC" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>אתם מנהלים לבד את התהליך</li>
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A9B4AC" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>אין מי שמתחייב לכם על לוח זמנים</li>
-      </ul>
-    </div>
     <div class="cmp us">
-      <h3>דרך קיסר דיגום</h3>
+      <h3>היתרונות בעבודה דרך קיסר דיגום</h3>
       <ul>
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7FD884" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>אותה מעבדה, במחיר טוב יותר</li>
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7FD884" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>ליווי אישי מההזמנה ועד התוצאה</li>
